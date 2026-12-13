@@ -1,8 +1,7 @@
 # Cory Zastoupil
 
-I'm a software engineer in Tampa, Florida. I build full-stack applications and applied AI tools that give people time back.
+I'm an AI software engineer in Tampa, Florida. I build full-stack applications and applied AI tools that give people time back.
 
-At Sonera, I connected self-service file processing to automated billing. The system saves the team over 40 hours a week. [Read the engineering case study](https://coryzastoupil.dev/#automation).
 
 ## Try my work
 
